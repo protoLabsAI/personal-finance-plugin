@@ -19,6 +19,20 @@ trivially trustable and host-free testable.
 - **Honest framing.** Outputs are *projections under stated assumptions*, not
   advice; the modeling tools echo their assumptions and a not-advice caveat.
 
+## Install
+
+From a protoAgent checkout:
+
+```bash
+python -m server plugin install https://github.com/protoLabsAI/personal-finance-plugin
+```
+
+Or use **Settings → Plugins** in the console. The plugin is off after install: enable
+`personal-finance` in **Settings → Plugins**, or set `plugins.enabled: [personal-finance]` in
+`config/langgraph-config.yaml`.
+
+Then try: "What's the monthly payment on a $300,000 loan at 6% over 30 years?"
+
 ## Tools
 
 Returns are typed dicts of figures plus a short `summary` string. Large outputs
